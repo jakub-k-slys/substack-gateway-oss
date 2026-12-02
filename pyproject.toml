@@ -6,7 +6,7 @@ dependencies = [
   "gateway_oss",
   "gateway_core",
   "fastapi>=0.165.0",
-  "fastmcp>=4.2.4",
+  "fastmcp>=4.2.6",
   "starlette",
   "uvicorn>=0.54.0",
   "uvloop>=0.23.0",
