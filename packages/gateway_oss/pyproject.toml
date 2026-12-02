@@ -7,7 +7,7 @@ dependencies = [
   "httpx>=0.28.0",
   "pydantic>=2.14.4",
   "pydantic-settings>=2.16.3",
-  "fastmcp>=4.2.4",
+  "fastmcp>=4.2.6",
   "markdownify>=1.2.4",
   "uvloop>=0.23.0",
   "gateway_core",
