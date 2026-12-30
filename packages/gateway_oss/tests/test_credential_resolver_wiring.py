@@ -57,7 +57,7 @@ def test_protocol_default_returns_none() -> None:
     context = GatewayExtensionContext(settings=None)  # ty: ignore[invalid-argument-type]
     # The protocol's other members have no default, so a type checker sees
     # _Bare as abstract; only the default under test is ever called.
-    bare = _Bare()  # ty: ignore[call-non-callable]
+    bare = _Bare()  # ty: ignore[abstract-class-instantiation]
     assert bare.get_credential_resolver(context) is None
 
 
