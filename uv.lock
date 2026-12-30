@@ -602,7 +602,7 @@ requires-dist = [
     { name = "httpx", specifier = ">=0.29.0" },
     { name = "markdownify", specifier = ">=1.2.4" },
     { name = "pydantic", specifier = ">=2.14.4" },
-    { name = "pydantic-settings", specifier = ">=2.16.3" },
+    { name = "pydantic-settings", specifier = ">=2.16.4" },
 ]
 
 [[package]]
@@ -900,7 +900,7 @@ requires-dist = [
     { name = "httpx", specifier = ">=0.29.0" },
     { name = "markdownify", specifier = ">=1.2.4" },
     { name = "pydantic", specifier = ">=2.14.4" },
-    { name = "pydantic-settings", specifier = ">=2.16.3" },
+    { name = "pydantic-settings", specifier = ">=2.16.4" },
     { name = "uvloop", specifier = ">=0.23.0" },
 ]
 

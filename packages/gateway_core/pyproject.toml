@@ -5,7 +5,7 @@ requires-python = ">=3.11"
 dependencies = [
   "httpx>=0.29.0",
   "pydantic>=2.14.4",
-  "pydantic-settings>=2.16.3",
+  "pydantic-settings>=2.16.4",
   "markdownify>=1.2.4",
 ]
 
